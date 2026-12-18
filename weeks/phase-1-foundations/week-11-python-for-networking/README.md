@@ -1,0 +1,3 @@
+# Week 11: Python for networking
+
+_Not started yet. Copy [the template](../../TEMPLATE.md) here when you begin this week._
