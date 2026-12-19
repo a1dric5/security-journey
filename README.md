@@ -374,6 +374,43 @@ By week 52 your portfolio is public, you have met people in the field, and your 
 - [ ] Plan the next 90 days: next cert, next project, next CTF
 - [ ] Deliverable: a one-year retrospective post
 
+## Certifications by pathway
+
+Certs for each security pathway, from entry level to senior, as of December 2026. A star (★) marks the ones that come up most in job postings. For internships, projects count for more than any cert past Security+.
+
+**Works for any pathway:** ISC2 CC (a cheap first step), then **CompTIA Security+ ★** (V8, SY0-801), then **CISSP ★** later (it needs 5 years of experience). Security+ is the one that gets you through HR filters.
+
+| Pathway | Entry | Mid | Advanced |
+|---|---|---|---|
+| GRC | Security+ | ISO 27001 Lead Auditor or Lead Implementer, **CISA ★**, CRISC, ISC2 CGRC | **CISM ★**, CISSP |
+| SOC analyst | Security+, **CySA+ ★** | BTL1, HTB CDSA, Microsoft SC-200, Splunk certs | GIAC GCIH |
+| Security awareness and UX | Security+ | SANS SSAP | Portfolio matters more than certs |
+| Cloud security | CCSK | **AWS Security Specialty (SCS-C03) ★**, Google Professional Cloud Security Engineer, Azure AZ-500 | CCSP, CKS (Kubernetes) |
+| AppSec | PortSwigger **BSCP**, Practical DevSecOps CDP | GIAC GWAPT or GWEB | **OSWE**, CSSLP |
+| Privacy engineering | IAPP **CIPT** | CIPP/US, CIPM | ISACA CDPSE, FIP |
+| Incident response and forensics | CySA+, HTB CDSA | **GCIH ★** | GCFA, GCFE, GNFA |
+| Pentesting | eJPT, PenTest+ | PNPT, HTB CPTS, **OSCP+ ★** | OSEP, CRTO, GPEN |
+| Detection engineering and threat hunting | CySA+, SC-200, Splunk | OffSec OSDA | GIAC GCIA, GCTI |
+| AI and LLM security | IAPP **AIGP** | ISACA AAISM (needs CISM or CISSP), AAIA | SANS GOAA, Practical DevSecOps CAISP |
+| Malware analysis and reverse engineering | None | Zero2Automated | GREM |
+| Exploit development and vulnerability research | None | OSED | OSEE, GXPN |
+| Cryptography | None | None | A degree and published papers, not certs |
+| Leadership | None | CISSP | CISM, CCISO |
+
+Notes:
+
+- CEH still passes HR filters, but practitioners don't respect it much.
+- AI security certs are new and still settling. CompTIA has announced SecAI+, but its details aren't confirmed yet. Published research and red-teaming writeups count for more than certs in this field.
+
+### My picks (privacy, AppSec and AI security, aiming at Spring 2027 internships)
+
+- [ ] **Security+**, the baseline filter for internships
+- [ ] **BSCP** for AppSec. It's cheap and hands-on, and it pairs with full-stack work.
+- [ ] **CIPT** for privacy engineering. It fits the privacy architecture I built for minors.
+- [ ] **AIGP** later, if AI security grabs me. NLP research plus prompt-injection writeups will count for more than the cert.
+
+Skip for now: CEH and the senior certs (CISSP, CISM, CCSP), because they need years of experience.
+
 ## Sources
 
 Links checked on December 18, 2026.
@@ -387,4 +424,5 @@ Links checked on December 18, 2026.
 - Red team: [Hack The Box Academy](https://academy.hackthebox.com/), [TCM Practical Ethical Hacking](https://tcm-sec.com/academy/practical-ethical-hacking/), [PNPT](https://certifications.tcm-sec.com/pnpt/)
 - Building: [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/), [flAWS](http://flaws.cloud/)
 - Policy: [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework), [CIS Controls](https://www.cisecurity.org/controls)
+- Certifications: [CSO Online, in-demand security certs](https://www.csoonline.com/article/4194130/13-in-demand-it-security-certifications-for-higher-pay.html), [AWS Security Specialty SCS-C03](https://docs.aws.amazon.com/aws-certification/latest/examguides/security-specialty-03.html), [AI security certifications 2026](https://www.practical-devsecops.com/best-ai-security-certifications-2026/)
 - Community: [OWASP Seattle](https://owasp.org/www-chapter-seattle/), [OWASP Seattle Meetup](https://meetup.com/owasp-seattle-chapter), [BSides Seattle 2027 call for speakers](https://sessionize.com/bsides-seattle-2027)
